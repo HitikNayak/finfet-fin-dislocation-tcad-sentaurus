@@ -1,0 +1,13 @@
+# Sentaurus Workbench temporary / large files
+*.log
+*.out
+*_fps.*
+*.sav
+n*_*.job
+pp*_*.cmd
+gjob*
+STDB/
+tmp/
+# OS / editor
+.DS_Store
+Thumbs.db
